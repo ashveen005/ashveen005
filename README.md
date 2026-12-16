@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ashveen
 
-<!--
-**ashveen005/ashveen005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Development student at NAIT in Edmonton (expected graduation 2027), interested in data analysis, software development, and junior opportunities.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+HTML · CSS · Python · pandas · SQL/MySQL · C# · Git/GitHub · Jupyter · Matplotlib · Excel
+
+## Featured Project
+
+**[Video Game Sales Analysis](https://github.com/ashveen005/video-game-sales-analysis)** — Action leads total sales through volume, while Platform has a higher average per record.
+
+## Currently Learning
+
+- Power BI
+- Stronger Excel and SQL
+
+## Contact
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/ashveen-judge-6976a92b8/).
